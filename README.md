@@ -22,7 +22,7 @@
 
     **1.** Create Profit and Loss (P&L) reports by _[Fiscal Year](https://github.com/DataCrafter-Harshit/Excel-Sales-And-Finance-Analytics-Report/blob/main/Finance%20Analytics%20Profit%20And%20Loss%20By%20Fiscal%20Years%202.pdf) & _[Months](https://github.com/DataCrafter-Harshit/Excel-Sales-And-Finance-Analytics-Report/blob/main/Finance%20Analytics%20Profit%20And%20Loss%20By%20Fiscal%20Months.pdf)
 
-   **2.** Create Profit and Loss (P&L) reports by _[Markets](https://github.com/KirandeepMarala/Excel-Sales_Analysis/blob/main/P%26L%20Statement%20by%20Markets.pdf)_
+   **2.** Create Profit and Loss (P&L) reports by _[Markets](https://github.com/DataCrafter-Harshit/Excel-Sales-And-Finance-Analytics-Report/blob/main/Finance%20Analytics%20Profit%20%26%20Loss%20For%20Markets.pdf)
 
 - **Purpose of sales analytics:** Evaluation of financial performance, support decision-making, and facilitate communication with stakeholders.
 
